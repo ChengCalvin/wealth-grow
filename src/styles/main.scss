@@ -1,0 +1,61 @@
+@import './reset';
+@import './variables';
+@import './mixins';
+
+/* Global styles */
+body {
+  font-family: $font-family;
+  color: $color-text-primary;
+  background-color: $color-bg-secondary;
+  font-size: $font-size-md;
+}
+
+/* Typography */
+h1 {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-lg;
+}
+
+h2 {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-md;
+}
+
+h3 {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-md;
+}
+
+/* Utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: $spacing-lg;
+
+  @include mobile {
+    padding: $spacing-md;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-secondary {
+  color: $color-text-secondary;
+}
+
+.text-success {
+  color: $color-success;
+}
+
+.text-error {
+  color: $color-error;
+}
+
+.text-warning {
+  color: $color-warning;
+}

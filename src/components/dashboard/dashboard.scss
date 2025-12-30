@@ -1,0 +1,41 @@
+.dashboard {
+  min-height: 100vh;
+  background: $color-bg-secondary;
+
+  &__header {
+    @include flex-between;
+    background: $color-bg-primary;
+    padding: $spacing-lg;
+    border-bottom: 1px solid $color-border;
+    box-shadow: $shadow-sm;
+  }
+
+  &__signout {
+    @include button-reset;
+    padding: $spacing-sm $spacing-lg;
+    background: $color-error;
+    color: white;
+    border-radius: $radius-md;
+    font-weight: $font-weight-medium;
+    transition: background $transition-fast;
+
+    &:hover {
+      background: darken($color-error, 10%);
+    }
+  }
+
+  &__content {
+    padding: $spacing-xl;
+  }
+}
+
+.loading-container {
+  @include flex-center;
+  min-height: 100vh;
+  background: $color-bg-secondary;
+}
+
+.loading-spinner {
+  font-size: $font-size-lg;
+  color: $color-text-secondary;
+}

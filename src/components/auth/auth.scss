@@ -1,0 +1,129 @@
+.auth {
+  min-height: 100vh;
+  @include flex-center;
+  background: $color-bg-secondary;
+  padding: $spacing-lg;
+
+  &__container {
+    @include card;
+    width: 100%;
+    max-width: 420px;
+  }
+
+  &__title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    text-align: center;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__subtitle {
+    color: $color-text-secondary;
+    text-align: center;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__error {
+    background: rgba($color-error, 0.1);
+    color: $color-error;
+    padding: $spacing-md;
+    border-radius: $radius-md;
+    margin-bottom: $spacing-lg;
+    font-size: $font-size-sm;
+  }
+
+  &__form {
+    margin-bottom: $spacing-lg;
+  }
+
+  &__form-group {
+    margin-bottom: $spacing-lg;
+  }
+
+  &__label {
+    display: block;
+    font-weight: $font-weight-medium;
+    margin-bottom: $spacing-sm;
+    color: $color-text-primary;
+  }
+
+  &__input {
+    @include input-reset;
+    width: 100%;
+
+    &:disabled {
+      background: $color-bg-tertiary;
+      cursor: not-allowed;
+    }
+  }
+
+  &__button {
+    @include button-reset;
+    width: 100%;
+    padding: $spacing-md;
+    border-radius: $radius-md;
+    font-weight: $font-weight-medium;
+    transition: all $transition-fast;
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    &--primary {
+      background: $color-primary;
+      color: white;
+
+      &:hover:not(:disabled) {
+        background: $color-primary-dark;
+      }
+    }
+
+    &--google {
+      background: white;
+      border: 1px solid $color-border;
+      color: $color-text-primary;
+
+      &:hover:not(:disabled) {
+        background: $color-bg-tertiary;
+      }
+    }
+  }
+
+  &__divider {
+    display: flex;
+    align-items: center;
+    margin: $spacing-lg 0;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+
+    &::before,
+    &::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: $color-border;
+    }
+
+    span {
+      padding: 0 $spacing-md;
+    }
+  }
+
+  &__footer {
+    text-align: center;
+    margin-top: $spacing-lg;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+  }
+
+  &__link {
+    color: $color-primary;
+    text-decoration: none;
+    font-weight: $font-weight-medium;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
