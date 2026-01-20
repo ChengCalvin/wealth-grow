@@ -1,0 +1,14 @@
+{
+  "workflow": {
+    "mode": "yolo",
+    "depth": "comprehensive",
+    "execution": "parallel",
+    "commit_docs": true
+  },
+  "project": {
+    "name": "WealthGrow",
+    "type": "web-app",
+    "stack": ["vite", "react", "firebase"],
+    "timeline": "3-weeks"
+  }
+}
